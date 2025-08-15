@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+
+</head>
+
+<body style="background-color: #c5e4e7;">
+
+
+
+    <div class="container-fluid vh-100 d-flex flex-column justify-content-center align-items-center">
+
+        <p class="m-0 mb-4"
+            style="color: #3d6666; font-family: Space Mono, monospace; font-weight:700; font-size:20px;">
+            SPLI <br>TTER
+        </p>
+
+        <div class="row justify-content-center w-100">
+            <div class="col-md-6">
+                <div class="card" style="border-radius: 20px;">
+
+                    <div class="row ">
+                        <div class="col-md-6 p-5 ">
+                            <div>
+                                <label class="w-100 " style="color: #556f6f9d; margin-bottom: 5px;
+                               font-weight: 700; font-size :14px;font-family: Space Mono, monospace"
+                                    for="bill ">Bill</label>
+                                <input id="billInput" class="form-control inputCol " style="" type="number"
+                                    placeholder="0">
+
+                            </div>
+
+                            <div><label for="select tip" style="color: #556f6f9d;margin-top:20px;
+                            margin-bottom: 10px; font-size :14px;
+                            font-weight: 700; font-family: Space Mono, monospace">Select tip %</label></div>
+                            <div
+                                class="d-flex flex-wrap justify-content-center align-items-center gap-3  main-container">
+                                <button type="button" class="btn customBtn ">
+                                    5%
+                                </button>
+                                <button type="button" class="btn customBtn ">
+                                    10%
+                                </button>
+                                <button type="button" class="btn customBtn ">
+                                    15%
+                                </button>
+
+                                <button type="button" class="btn customBtn  px-2">
+                                    25%
+                                </button>
+                                <button type="button" class="btn customBtn ">
+                                    50%
+                                </button>
+                                <div>
+                                    <input id="customTip" type="number" class="form-control inputCol " placeholder="0">
+
+                                </div>
+                            </div>
+
+
+                            <label class="w-100 " style="color: #3d6666;
+                                 font-weight: 700; color:#556f6f9d ;font-size :14px;
+                                 margin-top:20px  ;font-family: Space Mono, monospace" for="No of people ">No of people
+                                <span id="errorMsg" class="float-end text-danger" style="font-size : 14px ">Can't be
+                                    zero</span></label>
+
+                            <input id="peopleInput" class="form-control  inputCol" type="number" placeholder="0">
+
+
+                        </div>
+                        <div class="col-md-6 ">
+                            <div class="card" style="margin :20px ;
+                       border-radius:20px;
+                       background:#00474b">
+
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <label>
+                                        <div class="d-flex flex-column"
+                                            style="color: white;margin-top :30px;margin-left: 35px ;font-family: monospace;font-weight: 700;">
+                                            <span>Tip Amount</span>
+                                            <small style="font-size: small;margin-left: 0px;font-family: monospace; color: #dbe4e46e;
+                                                font-weight: 500;">/person</small>
+                                        </div>
+                                    </label>
+
+                                    <h2 id="tipAmount" class="mb-0"
+                                        style="margin-right: 20px;margin-top: 30px; font-family: 'Space Mono', monospace; color: #26c0ab; font-weight: 700;">
+                                        $0.00
+                                    </h2>
+                                    </label>
+                                </div>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <label>
+                                        <div class="d-flex flex-column"
+                                            style="color: white;margin-top :30px;margin-left: 35px ;font-family: monospace;">
+                                            <span style="font-weight: 700;">Total</span>
+                                            <small
+                                                style="font-size: small;margin-left: 0px;font-family: monospace;font-weight: 500; color: #dbe4e46e;">/person</small>
+                                        </div>
+                                    </label>
+
+                                    <h2 id="totalDisplay" class="mb-0"
+                                        style="margin-right: 20px;margin-top: 30px; font-family: 'Space Mono', monospace; color: #26c0ab; font-weight: 700;">
+                                        $0.00
+                                    </h2>
+                                    </label>
+                                </div>
+                                <div class="d-grid gap-2 col-10 mx-auto ">
+                                    <button class="btn resetBtn " type="button">Reset</button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+
+
+    .customBtn {
+        background: #3d6666;
+        color: white;
+        font-family: Space Mono, monospace;
+        font-weight: 700;
+
+    }
+
+    .customBtn:hover {
+        background: #26c0ab;
+
+    }
+
+    .customBtn:active {
+        background: #26c0ab;
+    }
+    .customBtn.active-btn {
+        background: #26c0ab;
+        color: #00474b;
+    }
+
+    .inputCol {
+        background: #eaeced;
+        color: #556f6f9d;
+        border: none;
+        box-shadow: none !important;
+        text-align: right;
+        font-family: Space Mono, monospace;
+        font-weight: 700;
+
+
+    }
+
+    .inputCol::-webkit-outer-spin-button,
+    .inputCol::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+
+
+
+    .inputCol:focus {
+        border: 2px solid#26c0ab;
+        color: #556f6f9d;
+
+    }
+
+    .resetBtn {
+        background: #26c0ab;
+        color: #2c3d3dd9;
+        margin-bottom: 30px;
+        margin-top: 120px;
+        font-weight: 700;
+        border: none !important;
+    }
+
+
+
+
+
+    .resetBtn:active {
+        background: #0d686d;
+        cursor: pointer;
+    }
+
+    .resetBtn:hover {
+        background: #57baac;
+        color: #2c3d3dcf;
+    }
+
+    .main-container>button {
+        flex: 1 1 calc(25% - 0.5rem);
+    }
+
+    .main-container>div {
+        flex: 1 1 calc(25% - 0.5rem);
+    }
+
+    /* 2 in a row on mobile */
+    @media (max-width: 576px) {
+        .main-container>button {
+            flex: 1 1 calc(50% - 0.5rem);
+        }
+
+        .main-container>div {
+            flex: 1 1 calc(50% - 0.5rem);
+        }
+    }
+</style>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const billInput = document.querySelector("#billInput");
+        const tipButtons = document.querySelectorAll(".customBtn");
+        const customTipInput = document.querySelector("#customTip");
+        const peopleInput = document.querySelector("#peopleInput");
+        const tipAmountDisplay = document.querySelector("#tipAmount");
+        const totalDisplay = document.querySelector("#totalDisplay");
+        const resetBtn = document.querySelector(".resetBtn");
+        const errorMsg = document.querySelector("#errorMsg");
+
+        let bill = 0, tipPercent = 0, people = 1;
+
+        function calculate() {
+            if (people <= 0) {
+                errorMsg.style.display = "inline";
+                tipAmountDisplay.textContent = "$0.00";
+                totalDisplay.textContent = "$0.00";
+                return;
+            }
+            errorMsg.style.display = "none";
+
+            const tipAmountPerPerson = (bill * (tipPercent / 100)) / people;
+            const totalPerPerson = (bill / people) + tipAmountPerPerson;
+
+            tipAmountDisplay.textContent = `$${tipAmountPerPerson.toFixed(2)}`;
+            totalDisplay.textContent = `$${totalPerPerson.toFixed(2)}`;
+        }
+
+        billInput.addEventListener("input", function () {
+            bill = parseFloat(this.value) || 0;
+            calculate();
+        });
+
+    tipButtons.forEach(btn => {
+    btn.addEventListener("click", function () {
+        
+        tipButtons.forEach(b => b.classList.remove("active-btn"));
+        
+        this.classList.add("active-btn");
+
+        tipPercent = parseFloat(this.textContent.replace('%', '')) || 0;
+
+        customTipInput.value = "";
+
+        calculate();
+    });
+});
+
+
+
+        customTipInput.addEventListener("input", function () {
+            tipPercent = parseFloat(this.value) || 0;
+            calculate();
+        });
+
+        peopleInput.addEventListener("input", function () {
+            people = parseInt(this.value) || 0;
+            calculate();
+        });
+
+        resetBtn.addEventListener("click", function () {
+            billInput.value = "";
+            customTipInput.value = "";
+            peopleInput.value = "";
+            bill = 0; tipPercent = 0; people = 1;
+            tipAmountDisplay.textContent = "$0.00";
+            totalDisplay.textContent = "$0.00";
+            errorMsg.style.display = "none";
+        });
+    });
+
+</script>
